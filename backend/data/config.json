@@ -1,0 +1,8 @@
+{
+  "provider_priority": [
+    "zhipu",
+    "qwen",
+    "deepseek",
+    "openai"
+  ]
+}
