@@ -160,7 +160,7 @@ QWEN_API_KEY=your_qwen_api_key_here
 OPENAI_API_KEY=your_openai_api_key_here
 
 # 数据库 (默认使用 SQLite)
-DATABASE_URL=sqlite:///./data/translation.db
+DATABASE_URL=mysql+aiomysql://user:pass@127.0.0.1:3306/translation
 
 # 文件存储
 UPLOAD_DIR=./data/uploads
